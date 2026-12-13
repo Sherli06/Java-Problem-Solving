@@ -1,0 +1,29 @@
+
+import java.util.Scanner;
+public class AutomorphicNumber
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n= sc.nextInt();
+	    int a = n;//5
+	    int count = 0;
+	    while(n>0){
+	       int digit = n%10;
+	       count++;
+	       n=n/10;
+	    }
+	    
+	    //count=2
+        int sqr=a*a;//25
+        int digit = sqr%(int)Math.pow(10,count);
+        if(a==digit){
+            System.out.println("Automorphic num");
+        }else{
+            System.out.println("Not an automorphic num");
+        }
+	
+	}
+}
+// n=25-->25^2=625
+
+// n=5-->25
